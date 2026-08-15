@@ -1,0 +1,27 @@
+{
+    "admin": {
+        "password": "admin123",
+        "role": "Admin",
+        "entity_id": null
+    },
+    "test": {
+        "password": "test123",
+        "role": "Manufacturer",
+        "entity_id": 1
+    },
+    "bharadwaj_m": {
+        "password": "changeme123",
+        "role": "Manufacturer",
+        "entity_id": 2
+    },
+    "bharadwaj_v": {
+        "password": "changeme123",
+        "role": "Viewer",
+        "entity_id": null
+    },
+    "bharadwaj_s": {
+        "password": "changeme123",
+        "role": "Supplier",
+        "entity_id": 20
+    }
+}
